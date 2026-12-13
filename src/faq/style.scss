@@ -10,11 +10,14 @@
 	box-sizing: border-box;
 }
 
+// Widths and colour are set separately, so the softer colour below reaches
+// every side without a more specific selector overriding it.
 .wp-block-plain-faq-faq__item {
-	border-bottom: 1px solid;
+	border: 0 solid;
+	border-bottom-width: 1px;
 
 	&:first-child {
-		border-top: 1px solid;
+		border-top-width: 1px;
 	}
 }
 
@@ -48,6 +51,7 @@
 		height: 0.5em;
 		border-right: 2px solid currentcolor;
 		border-bottom: 2px solid currentcolor;
+		margin-right: 0.2em;
 		transform: translateY(-0.2em) rotate(45deg);
 		transition: transform 0.2s ease;
 	}
