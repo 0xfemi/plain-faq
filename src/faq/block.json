@@ -34,6 +34,10 @@
     "exclusive": {
       "type": "boolean",
       "default": false
+    },
+    "schema": {
+      "type": "boolean",
+      "default": false
     }
   },
   "supports": {

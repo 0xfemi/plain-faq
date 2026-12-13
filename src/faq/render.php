@@ -25,6 +25,11 @@ if ( empty( $plain_faq_items ) ) {
 
 $plain_faq_heading = plain_faq_heading_tag( $attributes['headingLevel'] ?? 3 );
 
+// Structured data is printed once, in the footer: see plain_faq_print_schema().
+if ( ! empty( $attributes['schema'] ) && plain_faq_should_collect_schema() ) {
+	plain_faq_schema_items( $plain_faq_items );
+}
+
 // A shared name makes the browser close the other items when one opens.
 // Browsers without support ignore it and let several stay open.
 $plain_faq_group = ! empty( $attributes['exclusive'] ) ? wp_unique_id( 'plain-faq-' ) : '';
