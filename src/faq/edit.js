@@ -59,6 +59,10 @@ export default function Edit( { attributes, setAttributes } ) {
 		setItems( items.filter( ( _item, i ) => i !== index ) );
 
 	const moveItem = ( from, to ) => {
+		// The end buttons stay focusable (aria-disabled), so guard here.
+		if ( to < 0 || to >= items.length ) {
+			return;
+		}
 		const next = [ ...items ];
 		const [ moved ] = next.splice( from, 1 );
 		next.splice( to, 0, moved );
@@ -158,16 +162,19 @@ export default function Edit( { attributes, setAttributes } ) {
 							size="small"
 							icon={ arrowUp }
 							label={ __( 'Move up', 'plain-faq' ) }
-							disabled={ index === 0 }
-							accessibleWhenDisabled
+							// aria-disabled rather than disabled: the button
+							// stays in the tab order so keyboard focus is not
+							// lost after moving an item to the top. Works in
+							// every supported WordPress version, unlike the
+							// newer accessibleWhenDisabled prop.
+							aria-disabled={ index === 0 }
 							onClick={ () => moveItem( index, index - 1 ) }
 						/>
 						<Button
 							size="small"
 							icon={ arrowDown }
 							label={ __( 'Move down', 'plain-faq' ) }
-							disabled={ index === items.length - 1 }
-							accessibleWhenDisabled
+							aria-disabled={ index === items.length - 1 }
 							onClick={ () => moveItem( index, index + 1 ) }
 						/>
 						<Button
