@@ -16,7 +16,7 @@
 
 	<!-- Keep in step with "Requires PHP" and "Requires at least" in plain-faq.php. -->
 	<config name="testVersion" value="7.4-"/>
-	<config name="minimum_wp_version" value="6.5"/>
+	<config name="minimum_wp_version" value="6.6"/>
 
 	<rule ref="WordPress"/>
 	<rule ref="PHPCompatibilityWP"/>

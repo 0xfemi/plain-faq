@@ -4,7 +4,7 @@
  * Plugin URI:        https://github.com/0xfemi/plain-faq
  * Description:       A server-rendered FAQ block built on native details elements. No front-end JavaScript.
  * Version:           0.1.0
- * Requires at least: 6.5
+ * Requires at least: 6.6
  * Requires PHP:      7.4
  * Author:            Oluwafemi Adenigba
  * Author URI:        https://github.com/0xfemi
