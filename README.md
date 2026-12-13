@@ -141,8 +141,10 @@ Gitflow, kept light.
 | `develop` | The next release. Feature and fix branches merge here through pull requests. |
 | `feature/*` | One change each, branched from `develop`. |
 | `fix/*` | A bug in unreleased work on `develop`. |
-| `release/x.y.z` | Freezes a release: version numbers and changelog date. Merges to `main`, then back to `develop`. |
-| `hotfix/x.y.z` | A bug in a released version. Branches from `main`, merges to `main` and `develop`. |
+| `release/x.y.z` | Freezes a release: version numbers and changelog date. Merges to `main` by pull request, then back to `develop` by a second pull request. |
+| `hotfix/x.y.z` | A bug in a released version. Branches from `main`, then merges to `main` and `develop`, each by pull request. |
+
+**Branch protection.** `main` and `develop` reject direct pushes, force pushes and deletion, and the rules apply to the repository owner too. A change merges only through a pull request whose four CI checks have passed against the latest target branch, with every review conversation resolved. Approving reviews aren't required, because this is a one-person repository and GitHub doesn't let you approve your own pull request. On a team I would require one approval on both branches.
 
 The merged feature branches are left on GitHub on purpose, so the history in this sample can be read. On a client project I delete them after merging.
 

@@ -29,7 +29,9 @@ jobs:
           version="${GITHUB_REF_NAME#v}"
           awk -v v="$version" '
             $0 ~ "^## \\[" v "\\]" { found = 1; next }
-            found && /^## \[/ { exit }
+            # Stop at the next version heading, or at the link references
+            # ("[1.0.0]: https://...") that end the file.
+            found && /^(## )?\[/ { exit }
             found { print }
           ' CHANGELOG.md > release-notes.md
           test -s release-notes.md || { echo "No CHANGELOG.md entry for $version"; exit 1; }
