@@ -6,6 +6,8 @@ Each entry says what a site owner will notice, not only what changed in the code
 
 ## [Unreleased]
 
+## [1.0.0] - 2026-12-13
+
 ### Added
 
 - FAQ block (`plain-faq/faq`). The server renders each question as a native `<details>` element, with no front-end JavaScript.
@@ -19,4 +21,5 @@ Each entry says what a site owner will notice, not only what changed in the code
 
 - WordPress 6.6 or later, PHP 7.4 or later.
 
-[Unreleased]: https://github.com/0xfemi/plain-faq/compare/main...develop
+[Unreleased]: https://github.com/0xfemi/plain-faq/compare/v1.0.0...develop
+[1.0.0]: https://github.com/0xfemi/plain-faq/releases/tag/v1.0.0

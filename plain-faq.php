@@ -3,7 +3,7 @@
  * Plugin Name:       Plain FAQ
  * Plugin URI:        https://github.com/0xfemi/plain-faq
  * Description:       A server-rendered FAQ block built on native details elements. No front-end JavaScript.
- * Version:           0.1.0
+ * Version:           1.0.0
  * Requires at least: 6.6
  * Requires PHP:      7.4
  * Author:            Oluwafemi Adenigba
@@ -20,7 +20,6 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'PLAIN_FAQ_VERSION', '0.1.0' );
 define( 'PLAIN_FAQ_DIR', plugin_dir_path( __FILE__ ) );
 
 require_once PLAIN_FAQ_DIR . 'includes/functions.php';

@@ -1,6 +1,6 @@
 {
   "name": "plain-faq",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "description": "A server-rendered FAQ block built on native <details> elements, with optional FAQPage structured data.",
   "author": "Oluwafemi Adenigba",
   "license": "GPL-2.0-or-later",
