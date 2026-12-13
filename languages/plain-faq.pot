@@ -8,8 +8,8 @@ msgstr ""
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"POT-Creation-Date: 2026-12-13T08:17:40+00:00\n"
-"Project-Id-Version: Plain FAQ 0.1.0\n"
+"POT-Creation-Date: 2026-12-13T08:50:54+00:00\n"
+"Project-Id-Version: Plain FAQ 1.0.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/plain-faq\n"
 "X-Domain: plain-faq\n"
 "X-Generator: WP-CLI 3.0.1\n"
@@ -63,91 +63,91 @@ msgstr ""
 msgid "Plain text (no heading)"
 msgstr ""
 
-#: src/faq/edit.js:70
+#: src/faq/edit.js:74
 msgid "FAQ settings"
 msgstr ""
 
-#: src/faq/edit.js:74
+#: src/faq/edit.js:78
 msgid "Question level"
 msgstr ""
 
-#: src/faq/edit.js:75
+#: src/faq/edit.js:79
 msgid "Pick the level that follows the heading above this block, so the page outline stays in order."
 msgstr ""
 
-#: src/faq/edit.js:87
+#: src/faq/edit.js:91
 msgid "Open the first question"
 msgstr ""
 
-#: src/faq/edit.js:95
+#: src/faq/edit.js:99
 msgid "Only one open at a time"
 msgstr ""
 
-#: src/faq/edit.js:96
+#: src/faq/edit.js:100
 msgid "Opening a question closes the others. Older browsers allow several to stay open."
 msgstr ""
 
-#: src/faq/edit.js:107
+#: src/faq/edit.js:111
 msgid "Structured data"
 msgstr ""
 
-#: src/faq/edit.js:112
+#: src/faq/edit.js:116
 msgid "Add FAQPage structured data"
 msgstr ""
 
-#: src/faq/edit.js:113
+#: src/faq/edit.js:117
 msgid "Describes these questions to search engines. Google shows FAQ results only for some government and health sites, so most sites can leave this off. Leave it off if an SEO plugin already adds FAQ data."
 msgstr ""
 
-#: src/faq/edit.js:130
+#: src/faq/edit.js:134
 msgid "FAQ"
 msgstr ""
 
-#: src/faq/edit.js:131
+#: src/faq/edit.js:135
 msgid "Add questions your visitors ask. Each one opens to show its answer."
 msgstr ""
 
-#: src/faq/edit.js:141
+#: src/faq/edit.js:145
 msgid "Add the first question"
 msgstr ""
 
-#: src/faq/edit.js:160
+#: src/faq/edit.js:164
 msgid "Move up"
 msgstr ""
 
-#: src/faq/edit.js:168
+#: src/faq/edit.js:176
 msgid "Move down"
 msgstr ""
 
-#: src/faq/edit.js:176
+#: src/faq/edit.js:183
 msgid "Remove question"
 msgstr ""
 
 #. translators: %d: position of the question in the list.
-#: src/faq/edit.js:186
+#: src/faq/edit.js:193
 #, js-format
 msgid "Question %d"
 msgstr ""
 
-#: src/faq/edit.js:189
+#: src/faq/edit.js:196
 msgid "Question"
 msgstr ""
 
 #. translators: %d: position of the question in the list.
-#: src/faq/edit.js:206
+#: src/faq/edit.js:213
 #, js-format
 msgid "Answer %d"
 msgstr ""
 
-#: src/faq/edit.js:209
+#: src/faq/edit.js:216
 msgid "Answer"
 msgstr ""
 
-#: src/faq/edit.js:224
+#: src/faq/edit.js:231
 msgid "Add question"
 msgstr ""
 
-#: src/faq/edit.js:227
+#: src/faq/edit.js:234
 msgid "Questions without an answer are not shown on the site."
 msgstr ""
 
