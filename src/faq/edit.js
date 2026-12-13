@@ -40,7 +40,7 @@ const HEADING_OPTIONS = [
 ];
 
 export default function Edit( { attributes, setAttributes } ) {
-	const { items, headingLevel, openFirst, exclusive } = attributes;
+	const { items, headingLevel, openFirst, exclusive, schema } = attributes;
 	const blockProps = useBlockProps();
 
 	const setItems = ( next ) => setAttributes( { items: next } );
@@ -101,6 +101,21 @@ export default function Edit( { attributes, setAttributes } ) {
 					onChange={ ( value ) =>
 						setAttributes( { exclusive: value } )
 					}
+				/>
+			</PanelBody>
+			<PanelBody
+				title={ __( 'Structured data', 'plain-faq' ) }
+				initialOpen={ false }
+			>
+				<ToggleControl
+					__nextHasNoMarginBottom
+					label={ __( 'Add FAQPage structured data', 'plain-faq' ) }
+					help={ __(
+						'Describes these questions to search engines. Google shows FAQ results only for some government and health sites, so most sites can leave this off. Leave it off if an SEO plugin already adds FAQ data.',
+						'plain-faq'
+					) }
+					checked={ schema }
+					onChange={ ( value ) => setAttributes( { schema: value } ) }
 				/>
 			</PanelBody>
 		</InspectorControls>
