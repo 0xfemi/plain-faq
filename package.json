@@ -1,0 +1,40 @@
+{
+  "name": "plain-faq",
+  "version": "0.1.0",
+  "description": "A server-rendered FAQ block built on native <details> elements, with optional FAQPage structured data.",
+  "author": "Oluwafemi Adenigba",
+  "license": "GPL-2.0-or-later",
+  "homepage": "https://github.com/0xfemi/plain-faq",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/0xfemi/plain-faq.git"
+  },
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  },
+  "files": [
+    "build",
+    "includes",
+    "languages",
+    "plain-faq.php",
+    "readme.txt",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "wp-scripts build --webpack-copy-php",
+    "start": "wp-scripts start --webpack-copy-php",
+    "format": "wp-scripts format src",
+    "lint:js": "wp-scripts lint-js src",
+    "lint:css": "wp-scripts lint-style \"src/**/*.scss\"",
+    "lint:php": "composer run lint",
+    "lint": "npm run lint:js && npm run lint:css && npm run lint:php",
+    "plugin-zip": "wp-scripts plugin-zip",
+    "env": "wp-env",
+    "make-pot": "wp-env run cli --env-cwd=wp-content/plugins/plain-faq wp i18n make-pot . languages/plain-faq.pot --exclude=build,node_modules,vendor"
+  },
+  "devDependencies": {
+    "@wordpress/env": "12.3.0",
+    "@wordpress/scripts": "35.0.0"
+  }
+}
