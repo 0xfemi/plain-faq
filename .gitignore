@@ -1,0 +1,15 @@
+# Dependencies
+/node_modules/
+/vendor/
+
+# Build output: produced by `npm run build`, shipped in the release zip
+/build/
+/plain-faq.zip
+
+# Local environment
+.wp-env.override.json
+.phpcs.xml
+phpcs.xml
+.DS_Store
+Thumbs.db
+*.log
