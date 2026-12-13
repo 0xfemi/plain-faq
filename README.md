@@ -25,7 +25,7 @@ It is deliberately small. I built it the way I would build a block that an agenc
 
 ![The block in the editor, with the FAQ settings and Structured data panels open](docs/editor.png)
 
-Requires WordPress 6.5 or later and PHP 7.4 or later. Tested on WordPress 6.5 (PHP 7.4) and 7.2 (PHP 8.3).
+Requires WordPress 6.6 or later and PHP 7.4 or later. Tested on WordPress 6.6 with PHP 7.4, and on WordPress 7.2 with PHP 8.3.
 
 ## Install and use
 
@@ -111,12 +111,19 @@ Avoid it. Existing posts keep the old name in their stored JSON, and the editor 
 
 ### Supported versions
 
-The plugin header (`Requires at least: 6.5`, `Requires PHP: 7.4`) is a promise, so CI checks it:
+The plugin header (`Requires at least: 6.6`, `Requires PHP: 7.4`) is a promise to every site that installs it. CI checks what it can:
 
 - PHPCompatibilityWP checks every PHP file against PHP 7.4 and up.
 - `php -l` runs on PHP 7.4 and 8.4.
-- PHPCS is told the minimum is WordPress 6.5, so it flags anything WordPress had already deprecated by then.
-- No linter can prove a WordPress function exists in 6.5. So before a release, I run the plugin on 6.5 by pointing wp-env at that version in a `.wp-env.override.json` (git-ignored): `{ "core": "https://wordpress.org/wordpress-6.5.zip", "phpVersion": "7.4" }`.
+- PHPCS is told the minimum is WordPress 6.6, so it flags anything WordPress had already deprecated by then.
+
+Linters can't check the rest, so before a release I run the plugin on the minimum version itself. wp-env does this with a git-ignored `.wp-env.override.json`:
+
+```json
+{ "core": "https://wordpress.org/wordpress-6.6.zip", "phpVersion": "7.4" }
+```
+
+This is not a formality. This plugin first claimed 6.5. On a real 6.5 install, the front end rendered but **the block never appeared in the editor**. The build depends on the `react-jsx-runtime` script, which WordPress added in 6.6, and WordPress silently skips a script whose dependency is missing. Every linter passed. [Pull request #6](https://github.com/0xfemi/plain-faq/pull/6) has the details and the reason I raised the minimum instead of working around the toolchain.
 
 Raising a minimum is a minor release with a changelog note, never a silent change.
 

@@ -15,4 +15,8 @@ Each entry says what a site owner will notice, not only what changed in the code
 - `plain_faq_schema` filter to change or switch off the structured data.
 - Translation template (`languages/plain-faq.pot`). Editor strings load from the bundled `languages` folder.
 
+### Requirements
+
+- WordPress 6.6 or later, PHP 7.4 or later.
+
 [Unreleased]: https://github.com/0xfemi/plain-faq/compare/main...develop
