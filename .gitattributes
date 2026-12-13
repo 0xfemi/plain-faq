@@ -2,6 +2,7 @@
 
 # Not shipped in the plugin zip or a `git archive` export.
 /.github export-ignore
+/docs export-ignore
 /src export-ignore
 /.editorconfig export-ignore
 /.gitattributes export-ignore
