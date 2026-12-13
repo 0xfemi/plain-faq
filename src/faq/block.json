@@ -1,0 +1,81 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "plain-faq/faq",
+  "version": "1.0.0",
+  "title": "FAQ",
+  "category": "text",
+  "icon": "editor-help",
+  "description": "Questions and answers that open and close. Rendered on the server as native HTML, with no front-end JavaScript.",
+  "keywords": [ "faq", "questions", "answers", "accordion", "details" ],
+  "textdomain": "plain-faq",
+  "attributes": {
+    "items": {
+      "type": "array",
+      "default": [],
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": { "type": "string" },
+          "question": { "type": "string" },
+          "answer": { "type": "string" }
+        }
+      }
+    },
+    "headingLevel": {
+      "type": "integer",
+      "enum": [ 0, 2, 3, 4, 5, 6 ],
+      "default": 3
+    },
+    "openFirst": {
+      "type": "boolean",
+      "default": false
+    },
+    "exclusive": {
+      "type": "boolean",
+      "default": false
+    },
+    "schema": {
+      "type": "boolean",
+      "default": false
+    }
+  },
+  "supports": {
+    "html": false,
+    "align": [ "wide", "full" ],
+    "color": {
+      "text": true,
+      "background": true,
+      "link": true
+    },
+    "spacing": {
+      "margin": true,
+      "padding": true
+    },
+    "typography": {
+      "fontSize": true,
+      "lineHeight": true
+    }
+  },
+  "example": {
+    "attributes": {
+      "items": [
+        {
+          "id": "example-1",
+          "question": "How long does a typical project take?",
+          "answer": "Most small sites launch in four to six weeks, depending on how quickly content is ready."
+        },
+        {
+          "id": "example-2",
+          "question": "Do you offer ongoing maintenance?",
+          "answer": "Yes. Monthly plans cover updates, backups, uptime checks and small content changes."
+        }
+      ],
+      "openFirst": true
+    }
+  },
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./index.css",
+  "style": "file:./style-index.css",
+  "render": "file:./render.php"
+}

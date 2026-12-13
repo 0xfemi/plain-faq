@@ -1,0 +1,42 @@
+<?xml version="1.0"?>
+<ruleset name="Plain FAQ">
+	<description>WordPress Coding Standards, plus PHP and WordPress version compatibility checks.</description>
+
+	<file>.</file>
+
+	<!-- Built files are copies of src/; check the source, not the copy. -->
+	<exclude-pattern>/build/*</exclude-pattern>
+	<exclude-pattern>/node_modules/*</exclude-pattern>
+	<exclude-pattern>/vendor/*</exclude-pattern>
+
+	<arg name="extensions" value="php"/>
+	<arg name="colors"/>
+	<arg value="sp"/>
+	<arg name="parallel" value="8"/>
+
+	<!-- Keep in step with "Requires PHP" and "Requires at least" in plain-faq.php. -->
+	<config name="testVersion" value="7.4-"/>
+	<config name="minimum_wp_version" value="6.6"/>
+
+	<rule ref="WordPress"/>
+	<rule ref="PHPCompatibilityWP"/>
+
+	<!-- Every user-facing string must use this plugin's text domain. -->
+	<rule ref="WordPress.WP.I18n">
+		<properties>
+			<property name="text_domain" type="array">
+				<element value="plain-faq"/>
+			</property>
+		</properties>
+	</rule>
+
+	<!-- Every global function, constant and variable must carry the plugin prefix. -->
+	<rule ref="WordPress.NamingConventions.PrefixAllGlobals">
+		<properties>
+			<property name="prefixes" type="array">
+				<element value="plain_faq"/>
+				<element value="PLAIN_FAQ"/>
+			</property>
+		</properties>
+	</rule>
+</ruleset>

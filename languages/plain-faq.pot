@@ -1,0 +1,187 @@
+# Copyright (C) 2026 Oluwafemi Adenigba
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-13T08:50:54+00:00\n"
+"Project-Id-Version: Plain FAQ 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/plain-faq\n"
+"X-Domain: plain-faq\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Plugin Name of the plugin
+#: plain-faq.php:3
+msgid "Plain FAQ"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: plain-faq.php:4
+msgid "https://github.com/0xfemi/plain-faq"
+msgstr ""
+
+#. Description of the plugin
+#: plain-faq.php:5
+msgid "A server-rendered FAQ block built on native details elements. No front-end JavaScript."
+msgstr ""
+
+#. Author of the plugin
+#: plain-faq.php:9
+msgid "Oluwafemi Adenigba"
+msgstr ""
+
+#. Author URI of the plugin
+#: plain-faq.php:10
+msgid "https://github.com/0xfemi"
+msgstr ""
+
+#: src/faq/edit.js:34
+msgid "Heading 2"
+msgstr ""
+
+#: src/faq/edit.js:35
+msgid "Heading 3"
+msgstr ""
+
+#: src/faq/edit.js:36
+msgid "Heading 4"
+msgstr ""
+
+#: src/faq/edit.js:37
+msgid "Heading 5"
+msgstr ""
+
+#: src/faq/edit.js:38
+msgid "Heading 6"
+msgstr ""
+
+#: src/faq/edit.js:39
+msgid "Plain text (no heading)"
+msgstr ""
+
+#: src/faq/edit.js:74
+msgid "FAQ settings"
+msgstr ""
+
+#: src/faq/edit.js:78
+msgid "Question level"
+msgstr ""
+
+#: src/faq/edit.js:79
+msgid "Pick the level that follows the heading above this block, so the page outline stays in order."
+msgstr ""
+
+#: src/faq/edit.js:91
+msgid "Open the first question"
+msgstr ""
+
+#: src/faq/edit.js:99
+msgid "Only one open at a time"
+msgstr ""
+
+#: src/faq/edit.js:100
+msgid "Opening a question closes the others. Older browsers allow several to stay open."
+msgstr ""
+
+#: src/faq/edit.js:111
+msgid "Structured data"
+msgstr ""
+
+#: src/faq/edit.js:116
+msgid "Add FAQPage structured data"
+msgstr ""
+
+#: src/faq/edit.js:117
+msgid "Describes these questions to search engines. Google shows FAQ results only for some government and health sites, so most sites can leave this off. Leave it off if an SEO plugin already adds FAQ data."
+msgstr ""
+
+#: src/faq/edit.js:134
+msgid "FAQ"
+msgstr ""
+
+#: src/faq/edit.js:135
+msgid "Add questions your visitors ask. Each one opens to show its answer."
+msgstr ""
+
+#: src/faq/edit.js:145
+msgid "Add the first question"
+msgstr ""
+
+#: src/faq/edit.js:164
+msgid "Move up"
+msgstr ""
+
+#: src/faq/edit.js:176
+msgid "Move down"
+msgstr ""
+
+#: src/faq/edit.js:183
+msgid "Remove question"
+msgstr ""
+
+#. translators: %d: position of the question in the list.
+#: src/faq/edit.js:193
+#, js-format
+msgid "Question %d"
+msgstr ""
+
+#: src/faq/edit.js:196
+msgid "Question"
+msgstr ""
+
+#. translators: %d: position of the question in the list.
+#: src/faq/edit.js:213
+#, js-format
+msgid "Answer %d"
+msgstr ""
+
+#: src/faq/edit.js:216
+msgid "Answer"
+msgstr ""
+
+#: src/faq/edit.js:231
+msgid "Add question"
+msgstr ""
+
+#: src/faq/edit.js:234
+msgid "Questions without an answer are not shown on the site."
+msgstr ""
+
+#: src/faq/block.json
+msgctxt "block title"
+msgid "FAQ"
+msgstr ""
+
+#: src/faq/block.json
+msgctxt "block description"
+msgid "Questions and answers that open and close. Rendered on the server as native HTML, with no front-end JavaScript."
+msgstr ""
+
+#: src/faq/block.json
+msgctxt "block keyword"
+msgid "faq"
+msgstr ""
+
+#: src/faq/block.json
+msgctxt "block keyword"
+msgid "questions"
+msgstr ""
+
+#: src/faq/block.json
+msgctxt "block keyword"
+msgid "answers"
+msgstr ""
+
+#: src/faq/block.json
+msgctxt "block keyword"
+msgid "accordion"
+msgstr ""
+
+#: src/faq/block.json
+msgctxt "block keyword"
+msgid "details"
+msgstr ""
