@@ -1,0 +1,87 @@
+/**
+ * Front-end and editor styles.
+ *
+ * Deliberately thin: fonts and colours come from the theme and from the
+ * block's colour and typography settings. Lines use currentcolor, so they
+ * follow whatever text colour is set.
+ */
+
+.wp-block-plain-faq-faq {
+	box-sizing: border-box;
+}
+
+.wp-block-plain-faq-faq__item {
+	border-bottom: 1px solid;
+
+	&:first-child {
+		border-top: 1px solid;
+	}
+}
+
+// Softer lines where the browser can mix colours. Written as @supports, not
+// as a second declaration, because the minifier drops the first of two.
+@supports (color: color-mix(in srgb, red 50%, blue)) {
+
+	.wp-block-plain-faq-faq__item {
+		border-color: color-mix(in srgb, currentcolor 25%, transparent);
+	}
+}
+
+.wp-block-plain-faq-faq__question {
+	display: flex;
+	align-items: baseline;
+	justify-content: space-between;
+	gap: 1em;
+	padding: 1em 0;
+	cursor: pointer;
+	list-style: none;
+
+	// Replace the browser's triangle with a chevron that sits on the right.
+	&::-webkit-details-marker {
+		display: none;
+	}
+
+	&::after {
+		content: "";
+		flex: none;
+		width: 0.5em;
+		height: 0.5em;
+		border-right: 2px solid currentcolor;
+		border-bottom: 2px solid currentcolor;
+		transform: translateY(-0.2em) rotate(45deg);
+		transition: transform 0.2s ease;
+	}
+
+	&:focus-visible {
+		outline: 2px solid currentcolor;
+		outline-offset: 2px;
+	}
+}
+
+details[open] > .wp-block-plain-faq-faq__question::after {
+	transform: translateY(0.1em) rotate(-135deg);
+}
+
+// Question headings keep the theme's font family and weight, but not its
+// heading sizes and margins: a list of h3-sized questions reads as shouting.
+.wp-block-plain-faq-faq__heading {
+	margin: 0;
+	font-size: inherit;
+	line-height: inherit;
+	font-weight: 600;
+}
+
+.wp-block-plain-faq-faq__answer {
+	padding: 0 0 1em;
+
+	> p {
+		margin: 0;
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+	.wp-block-plain-faq-faq__question::after {
+		transition: none;
+	}
+}
